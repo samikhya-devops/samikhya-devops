@@ -1,48 +1,63 @@
 # Hi, I'm Samikhya Panigrahi 👋
 
-Aspiring DevOps Engineer with hands-on experience in building and deploying CI/CD pipelines and cloud infrastructure.  
-Focused on writing clean infrastructure code, automation, and cost-aware cloud practices.
+DevOps Engineer with hands-on experience in building CI/CD pipelines, automating infrastructure, and monitoring cloud-based applications.  
+Focused on reliability, automation, and cost-aware cloud practices.
 
 ---
 
 ## 🚀 Skills & Tools
 - **Cloud:** AWS (EC2, VPC, S3, IAM)
-- **IaC & Config Mgmt:** Terraform, Ansible
+- **Infrastructure as Code:** Terraform
+- **Configuration Management:** Ansible
 - **CI/CD:** Jenkins
-- **Containers:** Docker, Kubernetes (Basics)
-- **Monitoring:** Prometheus, Grafana
-- **App Server:** Apache Tomcat
+- **Application Server:** Apache Tomcat
+- **Containers & Orchestration:** Docker, Kubernetes (Foundational)
+- **Monitoring & Observability:** Prometheus, Grafana
 - **Build Tools:** Maven
 - **Version Control:** Git, GitHub
-- **OS:** Linux
+- **Operating System:** Linux
+
+---
+
+## 🎯 Core Competencies
+- Designing and implementing end-to-end CI/CD pipelines
+- Automating infrastructure provisioning using Terraform
+- Server configuration and application deployment using Ansible
+- Deploying Java applications on Apache Tomcat
+- Monitoring systems and applications using Prometheus and Grafana
+- Troubleshooting Linux, CI/CD, and cloud infrastructure issues
+- Practicing cost-optimized and secure cloud usage
 
 ---
 
 ## 🛠️ Projects
-- 🔹 CI/CD Pipeline using Jenkins, Maven & Docker  
-- 🔹 AWS Infrastructure Automation with Terraform  
-- 🔹 Kubernetes Deployment on EC2  
-- 🔹 End-to-End DevOps Capstone Project  
+- 🔹 **CI/CD Pipeline with Jenkins, Maven & Tomcat**  
+  Automated build, test, and deployment of a Java application.
 
-📌 Detailed documentation and screenshots are available inside each repository.
+- 🔹 **Configuration Management using Ansible**  
+  Automated Tomcat installation and application deployment.
+
+- 🔹 **AWS Infrastructure Automation with Terraform**  
+  Provisioned VPC, EC2, Security Groups, and related resources.
+
+- 🔹 **Monitoring with Prometheus & Grafana**  
+  Collected system and application metrics and visualized dashboards.
+
+- 🔹 **End-to-End DevOps Capstone Project**  
+  Integrated Terraform, Jenkins, Docker, Kubernetes, and monitoring tools.
+
+📌 Each project repository contains detailed documentation and screenshots.
 
 ---
 
-## 📚 Currently Learning
-- Advanced Terraform (modules, best practices)
-- Kubernetes (services, deployments)
-- Cloud cost optimization
-- Real-world DevOps troubleshooting
-
----
-
-## 📌 Notes
-All cloud resources used in projects were **intentionally destroyed after testing** to avoid unnecessary costs.  
-Screenshots are included as proof of successful execution.
+## 📌 Project Status
+All projects were successfully deployed and tested.  
+Cloud infrastructure was intentionally destroyed after validation to avoid unnecessary costs.  
+Screenshots are included as proof of execution.
 
 ---
 
 ## 🤝 Open to Opportunities
-I am actively looking for **Junior DevOps / Cloud Engineer roles** and internships.
+Actively seeking **Junior DevOps / Cloud Engineer** roles.
 
 📍 Location: India
